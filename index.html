@@ -54,7 +54,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.75)}}
 .sig-pill{margin:16px 12px;padding:14px 16px;background:#112233;border-radius:var(--radius);border:1px solid #1a3a5c}
 .sig-pill-label{font-size:10px;color:#2a5070;letter-spacing:1px;text-transform:uppercase;font-family:var(--mono);margin-bottom:8px}
-.sig-pill-action{font-size:15px;font-weight:700;color:#1a3a5c;font-family:var(--mono)}
+.sig-pill-action{font-size:15px;font-weight:700;color:#475569;font-family:var(--mono)}
 .sig-pill-regime{font-size:11px;color:#4a6a82;margin-top:3px}
 .nav-section{padding:16px 12px 8px}
 .nav-label{font-size:10px;color:#1a3a5c;letter-spacing:1.5px;text-transform:uppercase;font-family:var(--mono);padding:0 8px;margin-bottom:8px}
@@ -74,8 +74,8 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 .build-badge{font-size:11px;color:var(--text3);font-family:var(--mono);background:var(--bg2);border:1px solid var(--border);padding:6px 14px;border-radius:20px}
 
 /* Signal card */
-.signal-card{background:#e8f0f8;border:1px solid #90b8d4;border-left:4px solid #1a3a5c;border-radius:var(--radius);padding:24px 28px;margin-bottom:24px}
-.signal-regime-tag{font-size:11px;color:#1a3a5c;letter-spacing:2px;text-transform:uppercase;font-family:var(--mono);font-weight:600;margin-bottom:8px}
+.signal-card{background:#f4f6f9;border:1px solid #d0dce8;border-left:4px solid #475569;border-radius:var(--radius);padding:24px 28px;margin-bottom:24px}
+.signal-regime-tag{font-size:11px;color:#475569;letter-spacing:2px;text-transform:uppercase;font-family:var(--mono);font-weight:600;margin-bottom:8px}
 .signal-action{font-size:34px;font-weight:700;color:var(--text);line-height:1;margin-bottom:10px;letter-spacing:-1px}
 .signal-reason{font-size:13px;color:var(--text2);line-height:1.7;max-width:600px}
 .alloc-row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
@@ -244,7 +244,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   <div class="lock-sub">ASX Systematic Trading</div>
   <div class="lock-tip">
     <div class="lock-tip-title">Today's Trading Reminder</div>
-    <div class="lock-tip-body"><strong>Your edge: SMA250.</strong><br>If the ASX is above SMA250 and you hold GEAR, over the long run you capture the uptrend. Simple edges outlast complex ones.</div>
+    <div class="lock-tip-body"><strong>Position sizing matters.</strong><br>Being 80% in GEAR vs 40% in GEAR makes an enormous difference over time. Follow the allocation, not your gut.</div>
   </div>
   <div class="lock-form">
     <input class="lock-input" type="password" id="lock-pw" placeholder="Enter password" onkeydown="if(event.key==='Enter')unlock()">
@@ -263,8 +263,8 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   </div>
   <div class="sig-pill">
     <div class="sig-pill-label">Current Signal</div>
-    <div class="sig-pill-action">BUY GEAR</div>
-    <div class="sig-pill-regime">STRONG UPTREND</div>
+    <div class="sig-pill-action">HOLD CASH</div>
+    <div class="sig-pill-regime">NEUTRAL</div>
   </div>
   <div class="nav-section">
     <div class="nav-label">Navigation</div>
@@ -276,7 +276,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <div class="nav-item" onclick="showTab('guide',this)"><span class="nav-icon">&#9675;</span> How to Use</div>
   </div>
   <div class="sb-footer">
-    Built: 11 Dec 2026 09:45 AM AEDT<br>
+    Built: 12 Dec 2026 08:59 AM AEDT<br>
     Auto-updates 4:15pm daily<br><br>
     Not financial advice.<br>
     Paper trading only.
@@ -291,58 +291,58 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   <div class="page-header">
     <div>
       <div class="page-title">Dashboard</div>
-      <div class="page-sub">Updated 11 Dec 2026 09:45 AM AEDT</div>
+      <div class="page-sub">Updated 12 Dec 2026 08:59 AM AEDT</div>
     </div>
     <div class="build-badge">Auto-updates 4:15pm AEST/AEDT</div>
   </div>
 
   <div class="tip-box">
-    <strong>Your edge: SMA250.</strong>
-    If the ASX is above SMA250 and you hold GEAR, over the long run you capture the uptrend. Simple edges outlast complex ones.
+    <strong>Position sizing matters.</strong>
+    Being 80% in GEAR vs 40% in GEAR makes an enormous difference over time. Follow the allocation, not your gut.
   </div>
 
   <div class="signal-card">
-    <div class="signal-regime-tag">&#9679; STRONG UPTREND</div>
-    <div class="signal-action">BUY <span style="color:#1a3a5c;font-weight:700">GEAR</span></div>
-    <div class="signal-reason">Strong uptrend confirmed. ASX +2.9% above SMA250. Holding GEAR.</div>
+    <div class="signal-regime-tag">&#9679; NEUTRAL</div>
+    <div class="signal-action">HOLD CASH</div>
+    <div class="signal-reason">Neutral zone. ASX within 1% of SMA250 (+0.4%). Waiting for clear direction.</div>
     <div class="alloc-row">
-      <div class="alloc-chip"><div class="alloc-chip-name">GEAR &mdash; Long</div><div class="alloc-chip-val av-gear">65%</div></div>
+      <div class="alloc-chip"><div class="alloc-chip-name">GEAR &mdash; Long</div><div class="alloc-chip-val av-gear">0%</div></div>
       <div class="alloc-chip"><div class="alloc-chip-name">BBOZ &mdash; Short</div><div class="alloc-chip-val av-bboz">0%</div></div>
-      <div class="alloc-chip"><div class="alloc-chip-name">Cash</div><div class="alloc-chip-val av-cash">35%</div></div>
+      <div class="alloc-chip"><div class="alloc-chip-name">Cash</div><div class="alloc-chip-val av-cash">100%</div></div>
     </div>
   </div>
 
   <div class="metrics-row m4">
     <div class="metric-card">
       <div class="metric-label">ASX 200</div>
-      <div class="metric-val">9,096</div>
-      <div class="metric-sub" style="color:var(--green)">+0.13% today</div>
+      <div class="metric-val">8,875</div>
+      <div class="metric-sub" style="color:var(--red)">-2.44% today</div>
     </div>
     <div class="metric-card">
       <div class="metric-label">RSI (14)</div>
-      <div class="metric-val pos">82.7</div>
-      <div class="metric-sub">Overbought</div>
+      <div class="metric-val pos">65.7</div>
+      <div class="metric-sub">Neutral</div>
     </div>
     <div class="metric-card">
       <div class="metric-label">vs SMA 250</div>
-      <div class="metric-val pos">+2.9%</div>
-      <div class="metric-sub">SMA250: 8,837</div>
+      <div class="metric-val pos">+0.4%</div>
+      <div class="metric-sub">SMA250: 8,838</div>
     </div>
     <div class="metric-card">
       <div class="metric-label">vs SMA 20</div>
-      <div class="metric-val pos">+1.9%</div>
-      <div class="metric-sub">SMA20: 8,924</div>
+      <div class="metric-val neg">-0.4%</div>
+      <div class="metric-sub">SMA20: 8,913</div>
     </div>
   </div>
 
   <div style="margin-bottom:20px">
     <div class="etf-price-badge">
       <div class="etf-price-label">GEAR.AX Last Close</div>
-      <div class="etf-price-val">$38.09</div>
+      <div class="etf-price-val">$36.18</div>
     </div>
     <div class="etf-price-badge">
       <div class="etf-price-label">BBOZ.AX Last Close</div>
-      <div class="etf-price-val">$19.84</div>
+      <div class="etf-price-val">$20.97</div>
     </div>
   </div>
 
@@ -407,11 +407,11 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
         <div style="display:flex;gap:10px;flex-wrap:wrap">
           <div class="etf-price-badge" style="cursor:pointer" onclick="prefillPrice('GEAR',GEAR_PRICE)">
             <div class="etf-price-label">GEAR.AX &darr; click to prefill</div>
-            <div class="etf-price-val">$38.09</div>
+            <div class="etf-price-val">$36.18</div>
           </div>
           <div class="etf-price-badge" style="cursor:pointer" onclick="prefillPrice('BBOZ',BBOZ_PRICE)">
             <div class="etf-price-label">BBOZ.AX &darr; click to prefill</div>
-            <div class="etf-price-val">$19.84</div>
+            <div class="etf-price-val">$20.97</div>
           </div>
         </div>
       </div>
@@ -486,69 +486,29 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <div class="pulse-track">
       <div class="pulse-scroll">
         <span class="pulse-item">
-          <span class="pulse-ticker">RMD.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $35.90 (-0.3%)</span>
+          <span class="pulse-ticker">COH.ASX</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $152.50 (-0.8%)</span>
           <span class="pulse-badge" style="background:#3b82f6">MC</span>
         </span><span class="pulse-item">
-          <span class="pulse-ticker">CBA.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $172.00 (-0.4%)</span>
+          <span class="pulse-ticker">WTC.ASX</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $52.91 (-2.1%)</span>
           <span class="pulse-badge" style="background:#3b82f6">MC</span>
         </span><span class="pulse-item">
-          <span class="pulse-ticker">XRO.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $78.84 (-3.5%)</span>
+          <span class="pulse-ticker">STO.ASX</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $9.45 (-0.9%)</span>
           <span class="pulse-badge" style="background:#3b82f6">MC</span>
         </span><span class="pulse-item">
           <span class="pulse-ticker">COH.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $153.77 (-2.6%)</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $152.50 (-0.8%)</span>
           <span class="pulse-badge" style="background:#3b82f6">MC</span>
         </span><span class="pulse-item">
-          <span class="pulse-ticker">AMC.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $66.39 (-0.4%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
+          <span class="pulse-ticker">WTC.ASX</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $52.91 (-2.1%)</span>
+          <span class="pulse-badge" style="background:#3b82f6">MC</span>
         </span><span class="pulse-item">
           <span class="pulse-ticker">STO.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $9.54 (+0.1%)</span>
+          <span class="pulse-price" style="color:#ef4444">&#9660; $9.45 (-0.9%)</span>
           <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">ORI.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $22.45 (+0.5%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">REA.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $165.00 (+0.3%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">RMD.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $35.90 (-0.3%)</span>
-          <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">CBA.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $172.00 (-0.4%)</span>
-          <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">XRO.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $78.84 (-3.5%)</span>
-          <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">COH.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $153.77 (-2.6%)</span>
-          <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">AMC.ASX</span>
-          <span class="pulse-price" style="color:#ef4444">&#9660; $66.39 (-0.4%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">STO.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $9.54 (+0.1%)</span>
-          <span class="pulse-badge" style="background:#3b82f6">MC</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">ORI.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $22.45 (+0.5%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
-        </span><span class="pulse-item">
-          <span class="pulse-ticker">REA.ASX</span>
-          <span class="pulse-price" style="color:#22c55e">&#9650; $165.00 (+0.3%)</span>
-          <span class="pulse-badge" style="background:#8b5cf6">PB</span>
         </span>
       </div>
     </div>
@@ -564,7 +524,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <div class="hc-header">
       <div>
         <div class="hc-title">High Conviction Setups</div>
-        <div class="hc-sub">Top 4 &middot; 1:3 R/R enforced &middot; Above SMA200 &middot; $500K+ liquidity &middot; Updated 11 Dec 2026 09:45 AM AEDT</div>
+        <div class="hc-sub">Top 4 &middot; 1:3 R/R enforced &middot; Above SMA200 &middot; $500K+ liquidity &middot; Updated 12 Dec 2026 08:59 AM AEDT</div>
       </div>
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
         <div class="hc-stat-pill"><span class="hc-stat-label">Capital</span><span class="hc-stat-val">$10,000</span></div>
@@ -578,66 +538,6 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
         <thead><tr><th>Ticker</th><th>Strategy</th><th>Entry</th><th>Stop Loss</th><th>Target (3R)</th><th>Exit Signal</th><th>Why High Conviction?</th></tr></thead>
         <tbody><tr>
           <td>
-            <div style="font-weight:700;font-size:15px;color:#e2e8f0">RMD.ASX</div>
-            <div style="font-size:10px;color:#90b8d4;margin-top:2px">Healthcare</div>
-          </td>
-          <td>
-            <span style="display:inline-block;background:#eff6ff;color:#3b82f6;border:1px solid #3b82f6;
-              border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;">
-              Momentum +1
-            </span>
-          </td>
-          <td style="font-weight:600;color:#e2e8f0">$35.90</td>
-          <td style="color:#ef4444">$35.85
-            <div style="font-size:10px;color:#6b7280">-0.1% ATR $0.58</div>
-          </td>
-          <td style="color:#22c55e">$36.06
-            <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
-          </td>
-          <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
-          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 55 momentum sweet spot - Tight SMA20 touch</td>
-        </tr><tr>
-          <td>
-            <div style="font-weight:700;font-size:15px;color:#e2e8f0">CBA.ASX</div>
-            <div style="font-size:10px;color:#90b8d4;margin-top:2px">Financials</div>
-          </td>
-          <td>
-            <span style="display:inline-block;background:#eff6ff;color:#3b82f6;border:1px solid #3b82f6;
-              border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;">
-              Momentum +1
-            </span>
-          </td>
-          <td style="font-weight:600;color:#e2e8f0">$172.00</td>
-          <td style="color:#ef4444">$171.40
-            <div style="font-size:10px;color:#6b7280">-0.3% ATR $3.20</div>
-          </td>
-          <td style="color:#22c55e">$173.80
-            <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
-          </td>
-          <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
-          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 55 momentum sweet spot - Tight SMA20 touch</td>
-        </tr><tr>
-          <td>
-            <div style="font-weight:700;font-size:15px;color:#e2e8f0">XRO.ASX</div>
-            <div style="font-size:10px;color:#90b8d4;margin-top:2px">Technology</div>
-          </td>
-          <td>
-            <span style="display:inline-block;background:#eff6ff;color:#3b82f6;border:1px solid #3b82f6;
-              border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;">
-              Momentum +1
-            </span>
-          </td>
-          <td style="font-weight:600;color:#e2e8f0">$78.84</td>
-          <td style="color:#ef4444">$77.62
-            <div style="font-size:10px;color:#6b7280">-1.5% ATR $3.65</div>
-          </td>
-          <td style="color:#22c55e">$82.50
-            <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
-          </td>
-          <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
-          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 60 momentum sweet spot</td>
-        </tr><tr>
-          <td>
             <div style="font-weight:700;font-size:15px;color:#e2e8f0">COH.ASX</div>
             <div style="font-size:10px;color:#90b8d4;margin-top:2px">Healthcare</div>
           </td>
@@ -647,15 +547,55 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
               Momentum +1
             </span>
           </td>
-          <td style="font-weight:600;color:#e2e8f0">$153.77</td>
-          <td style="color:#ef4444">$152.21
-            <div style="font-size:10px;color:#6b7280">-1.0% ATR $3.84</div>
+          <td style="font-weight:600;color:#e2e8f0">$152.50</td>
+          <td style="color:#ef4444">$152.27
+            <div style="font-size:10px;color:#6b7280">-0.2% ATR $3.97</div>
           </td>
-          <td style="color:#22c55e">$158.45
+          <td style="color:#22c55e">$153.20
             <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
           </td>
           <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
-          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 56 momentum sweet spot</td>
+          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 55 momentum sweet spot - Tight SMA20 touch</td>
+        </tr><tr>
+          <td>
+            <div style="font-weight:700;font-size:15px;color:#e2e8f0">WTC.ASX</div>
+            <div style="font-size:10px;color:#90b8d4;margin-top:2px">Technology</div>
+          </td>
+          <td>
+            <span style="display:inline-block;background:#eff6ff;color:#3b82f6;border:1px solid #3b82f6;
+              border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;">
+              Momentum +1
+            </span>
+          </td>
+          <td style="font-weight:600;color:#e2e8f0">$52.91</td>
+          <td style="color:#ef4444">$52.45
+            <div style="font-size:10px;color:#6b7280">-0.9% ATR $3.09</div>
+          </td>
+          <td style="color:#22c55e">$54.29
+            <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
+          </td>
+          <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
+          <td style="font-size:11px;color:#94a3b8;max-width:180px">2 strategies confluent - RSI 64 momentum sweet spot - Tight SMA20 touch</td>
+        </tr><tr>
+          <td>
+            <div style="font-weight:700;font-size:15px;color:#e2e8f0">STO.ASX</div>
+            <div style="font-size:10px;color:#90b8d4;margin-top:2px">Energy</div>
+          </td>
+          <td>
+            <span style="display:inline-block;background:#eff6ff;color:#3b82f6;border:1px solid #3b82f6;
+              border-radius:20px;padding:3px 10px;font-size:11px;font-weight:600;">
+              Momentum
+            </span>
+          </td>
+          <td style="font-weight:600;color:#e2e8f0">$9.45</td>
+          <td style="color:#ef4444">$9.07
+            <div style="font-size:10px;color:#6b7280">-4.0% ATR $0.38</div>
+          </td>
+          <td style="color:#22c55e">$10.59
+            <div style="font-size:10px;color:#6b7280">R/R 3.0:1</div>
+          </td>
+          <td style="font-size:11px;color:#94a3b8;max-width:160px">RSI > 80 or close below SMA20</td>
+          <td style="font-size:11px;color:#94a3b8;max-width:180px">RSI 63 momentum sweet spot</td>
         </tr></tbody>
       </table>
     </div>
@@ -717,115 +657,45 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
         <tbody><tr>
           <td style="color:#64748b;font-size:11px">1</td>
           <td>
-            <span style="font-weight:600;color:#e2e8f0">RMD</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Healthcare</span>
-          </td>
-          <td style="color:#e2e8f0">$35.90</td>
-          <td class="neg-dark">&#9660; 0.3%</td>
-          <td><span class="strat-mini-badge strat-mc">MC</span> <span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#22c55e">55</td>
-          <td style="color:#64748b">$31.47 <span style="color:#22c55e;font-size:10px">+14.1%</span></td>
-          <td style="color:#64748b">0.6x <span style="font-size:10px;color:#475569">$52631K/day</span></td>
-          <td style="color:#ef4444">$35.85</td>
-          <td style="color:#22c55e">$36.06</td>
-        </tr><tr>
-          <td style="color:#64748b;font-size:11px">2</td>
-          <td>
-            <span style="font-weight:600;color:#e2e8f0">CBA</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Financials</span>
-          </td>
-          <td style="color:#e2e8f0">$172.00</td>
-          <td class="neg-dark">&#9660; 0.4%</td>
-          <td><span class="strat-mini-badge strat-mc">MC</span> <span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#22c55e">55</td>
-          <td style="color:#64748b">$164.73 <span style="color:#22c55e;font-size:10px">+4.4%</span></td>
-          <td style="color:#64748b">0.7x <span style="font-size:10px;color:#475569">$390628K/day</span></td>
-          <td style="color:#ef4444">$171.40</td>
-          <td style="color:#22c55e">$173.80</td>
-        </tr><tr>
-          <td style="color:#64748b;font-size:11px">3</td>
-          <td>
-            <span style="font-weight:600;color:#e2e8f0">XRO</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Technology</span>
-          </td>
-          <td style="color:#e2e8f0">$78.84</td>
-          <td class="neg-dark">&#9660; 3.5%</td>
-          <td><span class="strat-mini-badge strat-mc">MC</span> <span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#22c55e">60</td>
-          <td style="color:#64748b">$73.62 <span style="color:#22c55e;font-size:10px">+7.1%</span></td>
-          <td style="color:#64748b">0.4x <span style="font-size:10px;color:#475569">$198694K/day</span></td>
-          <td style="color:#ef4444">$77.62</td>
-          <td style="color:#22c55e">$82.50</td>
-        </tr><tr>
-          <td style="color:#64748b;font-size:11px">4</td>
-          <td>
             <span style="font-weight:600;color:#e2e8f0">COH</span>
             <span style="font-size:10px;color:#475569;margin-left:6px">Healthcare</span>
           </td>
-          <td style="color:#e2e8f0">$153.77</td>
-          <td class="neg-dark">&#9660; 2.6%</td>
+          <td style="color:#e2e8f0">$152.50</td>
+          <td class="neg-dark">&#9660; 0.8%</td>
           <td><span class="strat-mini-badge strat-mc">MC</span> <span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#22c55e">56</td>
-          <td style="color:#64748b">$133.19 <span style="color:#22c55e;font-size:10px">+15.5%</span></td>
-          <td style="color:#64748b">0.7x <span style="font-size:10px;color:#475569">$43700K/day</span></td>
-          <td style="color:#ef4444">$152.21</td>
-          <td style="color:#22c55e">$158.45</td>
+          <td style="color:#22c55e">55</td>
+          <td style="color:#64748b">$133.01 <span style="color:#22c55e;font-size:10px">+14.7%</span></td>
+          <td style="color:#64748b">0.6x <span style="font-size:10px;color:#475569">$43341K/day</span></td>
+          <td style="color:#ef4444">$152.27</td>
+          <td style="color:#22c55e">$153.20</td>
         </tr><tr>
-          <td style="color:#64748b;font-size:11px">5</td>
+          <td style="color:#64748b;font-size:11px">2</td>
           <td>
-            <span style="font-weight:600;color:#e2e8f0">AMC</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Industrials</span>
+            <span style="font-weight:600;color:#e2e8f0">WTC</span>
+            <span style="font-size:10px;color:#475569;margin-left:6px">Technology</span>
           </td>
-          <td style="color:#e2e8f0">$66.39</td>
-          <td class="neg-dark">&#9660; 0.4%</td>
-          <td><span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#94a3b8">67</td>
-          <td style="color:#64748b">$59.22 <span style="color:#22c55e;font-size:10px">+12.1%</span></td>
-          <td style="color:#64748b">0.7x <span style="font-size:10px;color:#475569">$31885K/day</span></td>
-          <td style="color:#ef4444">$66.18</td>
-          <td style="color:#22c55e">$67.02</td>
+          <td style="color:#e2e8f0">$52.91</td>
+          <td class="neg-dark">&#9660; 2.1%</td>
+          <td><span class="strat-mini-badge strat-mc">MC</span> <span class="strat-mini-badge strat-pb">PB</span></td>
+          <td style="color:#22c55e">64</td>
+          <td style="color:#64748b">$39.91 <span style="color:#22c55e;font-size:10px">+32.6%</span></td>
+          <td style="color:#64748b">0.5x <span style="font-size:10px;color:#475569">$175024K/day</span></td>
+          <td style="color:#ef4444">$52.45</td>
+          <td style="color:#22c55e">$54.29</td>
         </tr><tr>
-          <td style="color:#64748b;font-size:11px">6</td>
+          <td style="color:#64748b;font-size:11px">3</td>
           <td>
             <span style="font-weight:600;color:#e2e8f0">STO</span>
             <span style="font-size:10px;color:#475569;margin-left:6px">Energy</span>
           </td>
-          <td style="color:#e2e8f0">$9.54</td>
-          <td class="pos-dark">&#9650; 0.1%</td>
+          <td style="color:#e2e8f0">$9.45</td>
+          <td class="neg-dark">&#9660; 0.9%</td>
           <td><span class="strat-mini-badge strat-mc">MC</span></td>
-          <td style="color:#22c55e">65</td>
-          <td style="color:#64748b">$8.04 <span style="color:#22c55e;font-size:10px">+18.6%</span></td>
-          <td style="color:#64748b">0.4x <span style="font-size:10px;color:#475569">$281663K/day</span></td>
-          <td style="color:#ef4444">$9.16</td>
-          <td style="color:#22c55e">$10.68</td>
-        </tr><tr>
-          <td style="color:#64748b;font-size:11px">7</td>
-          <td>
-            <span style="font-weight:600;color:#e2e8f0">ORI</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Industrials</span>
-          </td>
-          <td style="color:#e2e8f0">$22.45</td>
-          <td class="pos-dark">&#9650; 0.5%</td>
-          <td><span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#94a3b8">81</td>
-          <td style="color:#64748b">$21.95 <span style="color:#22c55e;font-size:10px">+2.3%</span></td>
-          <td style="color:#64748b">0.6x <span style="font-size:10px;color:#475569">$46329K/day</span></td>
-          <td style="color:#ef4444">$21.99</td>
-          <td style="color:#22c55e">$23.82</td>
-        </tr><tr>
-          <td style="color:#64748b;font-size:11px">8</td>
-          <td>
-            <span style="font-weight:600;color:#e2e8f0">REA</span>
-            <span style="font-size:10px;color:#475569;margin-left:6px">Digital</span>
-          </td>
-          <td style="color:#e2e8f0">$165.00</td>
-          <td class="pos-dark">&#9650; 0.3%</td>
-          <td><span class="strat-mini-badge strat-pb">PB</span></td>
-          <td style="color:#94a3b8">70</td>
-          <td style="color:#64748b">$159.79 <span style="color:#22c55e;font-size:10px">+3.3%</span></td>
-          <td style="color:#64748b">0.8x <span style="font-size:10px;color:#475569">$33893K/day</span></td>
-          <td style="color:#ef4444">$162.80</td>
-          <td style="color:#22c55e">$171.60</td>
+          <td style="color:#22c55e">63</td>
+          <td style="color:#64748b">$8.05 <span style="color:#22c55e;font-size:10px">+17.3%</span></td>
+          <td style="color:#64748b">0.3x <span style="font-size:10px;color:#475569">$280438K/day</span></td>
+          <td style="color:#ef4444">$9.07</td>
+          <td style="color:#22c55e">$10.59</td>
         </tr></tbody>
       </table>
     </div>
@@ -842,37 +712,29 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
       <table class="hc-table">
         <thead><tr><th>Stock</th><th>Capital</th><th>Shares</th><th>Cost</th><th>Max Loss (incl. brok)</th><th>Free Ride (+10%)</th><th>Target (3R)</th></tr></thead>
         <tbody><tr>
-          <td style="font-weight:600;color:#e2e8f0">RMD</td>
-          <td style="color:#94a3b8">$3,333</td>
-          <td style="color:#e2e8f0">92</td>
-          <td style="color:#e2e8f0">$3,302.80</td>
-          <td style="color:#ef4444">-$7.92</td>
-          <td style="color:#f59e0b">$39.49</td>
-          <td style="color:#22c55e">$36.06 (3.0:1)</td>
-        </tr><tr>
-          <td style="font-weight:600;color:#e2e8f0">CBA</td>
-          <td style="color:#94a3b8">$3,333</td>
-          <td style="color:#e2e8f0">19</td>
-          <td style="color:#e2e8f0">$3,268.00</td>
-          <td style="color:#ef4444">-$14.39</td>
-          <td style="color:#f59e0b">$189.20</td>
-          <td style="color:#22c55e">$173.80 (3.0:1)</td>
-        </tr><tr>
-          <td style="font-weight:600;color:#e2e8f0">XRO</td>
-          <td style="color:#94a3b8">$3,333</td>
-          <td style="color:#e2e8f0">42</td>
-          <td style="color:#e2e8f0">$3,311.28</td>
-          <td style="color:#ef4444">-$54.24</td>
-          <td style="color:#f59e0b">$86.72</td>
-          <td style="color:#22c55e">$82.50 (3.0:1)</td>
-        </tr><tr>
           <td style="font-weight:600;color:#e2e8f0">COH</td>
           <td style="color:#94a3b8">$3,333</td>
           <td style="color:#e2e8f0">21</td>
-          <td style="color:#e2e8f0">$3,229.17</td>
-          <td style="color:#ef4444">-$35.73</td>
-          <td style="color:#f59e0b">$169.15</td>
-          <td style="color:#22c55e">$158.45 (3.0:1)</td>
+          <td style="color:#e2e8f0">$3,202.50</td>
+          <td style="color:#ef4444">-$7.87</td>
+          <td style="color:#f59e0b">$167.75</td>
+          <td style="color:#22c55e">$153.20 (3.0:1)</td>
+        </tr><tr>
+          <td style="font-weight:600;color:#e2e8f0">WTC</td>
+          <td style="color:#94a3b8">$3,333</td>
+          <td style="color:#e2e8f0">62</td>
+          <td style="color:#e2e8f0">$3,280.42</td>
+          <td style="color:#ef4444">-$31.58</td>
+          <td style="color:#f59e0b">$58.20</td>
+          <td style="color:#22c55e">$54.29 (3.0:1)</td>
+        </tr><tr>
+          <td style="font-weight:600;color:#e2e8f0">STO</td>
+          <td style="color:#94a3b8">$3,333</td>
+          <td style="color:#e2e8f0">352</td>
+          <td style="color:#e2e8f0">$3,326.40</td>
+          <td style="color:#ef4444">-$136.76</td>
+          <td style="color:#f59e0b">$10.39</td>
+          <td style="color:#22c55e">$10.59 (3.0:1)</td>
         </tr></tbody>
       </table>
     </div>
@@ -887,11 +749,11 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
   <div class="info-box">Results use real ASX 200 daily closes. GEAR modelled as 2x daily return minus 0.35% MER/year. BBOZ modelled as -2x daily return minus 0.56% MER/year.</div>
 
   <div class="metrics-row m5">
-    <div class="metric-card"><div class="metric-label">Total Return</div><div class="metric-val" style="color:#1a3a5c">+18.2%</div></div>
+    <div class="metric-card"><div class="metric-label">Total Return</div><div class="metric-val" style="color:#1a3a5c">+18.0%</div></div>
     <div class="metric-card"><div class="metric-label">CAGR</div><div class="metric-val" style="color:#1a3a5c">+8.6%</div></div>
-    <div class="metric-card"><div class="metric-label">Max Drawdown</div><div class="metric-val neg">-5.9%</div></div>
-    <div class="metric-card"><div class="metric-label">Win Rate</div><div class="metric-val pos">69%</div></div>
-    <div class="metric-card"><div class="metric-label">Sharpe Ratio</div><div class="metric-val pos">1.17</div></div>
+    <div class="metric-card"><div class="metric-label">Max Drawdown</div><div class="metric-val neg">-6.0%</div></div>
+    <div class="metric-card"><div class="metric-label">Win Rate</div><div class="metric-val pos">92%</div></div>
+    <div class="metric-card"><div class="metric-label">Sharpe Ratio</div><div class="metric-val pos">1.14</div></div>
   </div>
 
   <div class="card">
@@ -915,10 +777,10 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <table class="data-table">
       <thead><tr><th>Regime</th><th>Days</th><th>ETF</th><th>System Return</th><th>ASX Return</th><th>Result</th></tr></thead>
       <tbody><tr>
-          <td>UPTREND</td><td>56d</td>
+          <td>UPTREND</td><td>55d</td>
           <td><span class="badge badge-up">GEAR</span></td>
-          <td class="pos">+19.0%</td>
-          <td class="pos">+5.6%</td>
+          <td class="pos">+19.2%</td>
+          <td class="pos">+5.8%</td>
           <td><span class="result result-win">Outperformed</span></td></tr><tr>
           <td>STRONG UPTREND</td><td>75d</td>
           <td><span class="badge badge-up">GEAR</span></td>
@@ -930,10 +792,10 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
           <td class="pos">+12.9%</td>
           <td class="pos">+1.9%</td>
           <td><span class="result result-win">Outperformed</span></td></tr><tr>
-          <td>NEUTRAL</td><td>41d</td>
+          <td>NEUTRAL</td><td>42d</td>
           <td><span class="badge badge-nu">CASH</span></td>
-          <td class="pos">+12.9%</td>
-          <td class="pos">+1.6%</td>
+          <td class="pos">+14.9%</td>
+          <td class="pos">+2.1%</td>
           <td><span class="result result-win">Outperformed</span></td></tr><tr>
           <td>STRONG DOWNTREND</td><td>9d</td>
           <td><span class="badge badge-dn">BBOZ</span></td>
@@ -948,6 +810,11 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
     <table class="data-table">
       <thead><tr><th>Date</th><th>From</th><th></th><th>To</th><th>ASX Price</th></tr></thead>
       <tbody><tr>
+          <td style="font-size:12px">11 Dec 2026</td>
+          <td><span class="badge badge-up">STRONG UPTREND</span></td>
+          <td style="color:#90b8d4;font-size:16px">&#8594;</td>
+          <td><span class="badge badge-nu">NEUTRAL</span></td>
+          <td>8,875</td></tr><tr>
           <td style="font-size:12px">04 Dec 2026</td>
           <td><span class="badge badge-up">UPTREND</span></td>
           <td style="color:#90b8d4;font-size:16px">&#8594;</td>
@@ -992,12 +859,7 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
           <td><span class="badge badge-up">UPTREND</span></td>
           <td style="color:#90b8d4;font-size:16px">&#8594;</td>
           <td><span class="badge badge-nu">NEUTRAL</span></td>
-          <td>8,856</td></tr><tr>
-          <td style="font-size:12px">29 Oct 2026</td>
-          <td><span class="badge badge-nu">NEUTRAL</span></td>
-          <td style="color:#90b8d4;font-size:16px">&#8594;</td>
-          <td><span class="badge badge-up">UPTREND</span></td>
-          <td>8,892</td></tr></tbody>
+          <td>8,856</td></tr></tbody>
     </table>
   </div>
 </div>
@@ -1095,8 +957,8 @@ body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-
 </div>
 
 <script>
-const GEAR_PRICE = 38.09;
-const BBOZ_PRICE = 19.84;
+const GEAR_PRICE = 36.18;
+const BBOZ_PRICE = 20.97;
 
 // Password
 function unlock() {
@@ -1164,8 +1026,8 @@ function calcValue() {
 document.getElementById("t-price").addEventListener("input", calcValue);
 
 // Chart data
-var CD = {"labels": ["26 Jun", "29 Jun", "30 Jun", "01 Jul", "02 Jul", "03 Jul", "06 Jul", "07 Jul", "08 Jul", "09 Jul", "10 Jul", "13 Jul", "14 Jul", "15 Jul", "16 Jul", "17 Jul", "20 Jul", "21 Jul", "22 Jul", "23 Jul", "24 Jul", "27 Jul", "28 Jul", "29 Jul", "30 Jul", "31 Jul", "03 Aug", "04 Aug", "05 Aug", "06 Aug", "07 Aug", "10 Aug", "11 Aug", "12 Aug", "13 Aug", "14 Aug", "17 Aug", "18 Aug", "19 Aug", "20 Aug", "21 Aug", "24 Aug", "25 Aug", "26 Aug", "27 Aug", "28 Aug", "31 Aug", "01 Sep", "02 Sep", "03 Sep", "04 Sep", "07 Sep", "08 Sep", "09 Sep", "10 Sep", "11 Sep", "14 Sep", "15 Sep", "16 Sep", "17 Sep", "18 Sep", "21 Sep", "22 Sep", "23 Sep", "24 Sep", "25 Sep", "28 Sep", "29 Sep", "30 Sep", "01 Oct", "02 Oct", "05 Oct", "06 Oct", "07 Oct", "08 Oct", "09 Oct", "12 Oct", "13 Oct", "14 Oct", "15 Oct", "16 Oct", "19 Oct", "20 Oct", "21 Oct", "22 Oct", "23 Oct", "26 Oct", "27 Oct", "28 Oct", "29 Oct", "30 Oct", "02 Nov", "03 Nov", "04 Nov", "05 Nov", "06 Nov", "09 Nov", "10 Nov", "11 Nov", "12 Nov", "13 Nov", "16 Nov", "17 Nov", "18 Nov", "19 Nov", "20 Nov", "23 Nov", "24 Nov", "25 Nov", "26 Nov", "27 Nov", "30 Nov", "01 Dec", "02 Dec", "03 Dec", "04 Dec", "07 Dec", "08 Dec", "09 Dec", "10 Dec"], "closes": [8764.2, 8823.4, 8778.7, 8722.9, 8724.5, 8844.4, 8831.0, 8803.9, 8785.1, 8762.5, 8806.0, 8808.5, 8808.5, 8841.1, 8840.7, 8796.7, 8791.3, 8793.3, 8823.0, 8839.0, 8772.3, 8894.0, 8947.8, 9038.6, 8967.7, 8976.8, 9019.3, 9145.8, 9227.8, 9271.6, 9263.6, 9232.6, 9250.6, 9209.4, 9188.5, 9115.2, 9073.2, 9070.0, 9053.8, 9083.8, 9058.9, 9103.1, 9164.6, 9127.8, 9038.2, 9092.3, 9076.0, 9066.7, 8978.4, 9020.1, 9005.9, 9010.9, 8920.8, 8911.4, 8819.4, 8741.2, 8749.9, 8672.5, 8696.5, 8732.4, 8731.2, 8731.9, 8757.8, 8765.3, 8702.0, 8665.0, 8679.7, 8709.3, 8789.3, 8614.4, 8682.1, 8686.4, 8735.7, 8727.7, 8660.9, 8716.6, 8783.2, 8783.9, 8727.9, 8719.7, 8806.7, 8845.7, 8816.9, 8831.3, 8793.2, 8795.2, 8809.9, 8850.1, 8847.3, 8891.8, 8908.1, 8856.5, 8886.8, 8834.5, 9065.1, 9020.8, 9029.7, 9129.0, 9153.2, 9146.8, 9082.2, 9044.7, 8883.2, 8821.8, 8730.4, 8592.6, 8570.6, 8726.4, 8692.4, 8763.8, 8833.6, 8929.0, 8998.2, 9066.1, 9121.6, 9161.9, 9142.1, 9135.8, 9084.4, 9096.5], "sma20": [8771.97, 8776.55, 8779.02, 8778.94, 8775.88, 8783.8, 8794.09, 8804.08, 8810.67, 8817.13, 8817.23, 8811.96, 8806.5, 8800.24, 8796.72, 8795.12, 8793.88, 8794.19, 8794.92, 8799.44, 8799.84, 8803.37, 8811.83, 8827.61, 8839.77, 8846.39, 8855.8, 8872.9, 8895.03, 8920.49, 8943.37, 8964.57, 8986.68, 9005.09, 9022.48, 9038.41, 9052.5, 9066.34, 9077.88, 9090.12, 9104.45, 9114.9, 9125.74, 9130.2, 9133.73, 9139.5, 9142.34, 9138.38, 9125.91, 9113.34, 9100.45, 9089.37, 9072.88, 9057.98, 9039.53, 9020.83, 9004.66, 8984.79, 8966.92, 8949.35, 8932.97, 8914.41, 8894.07, 8875.94, 8859.13, 8837.77, 8817.95, 8800.08, 8790.63, 8770.34, 8754.15, 8737.93, 8728.67, 8719.49, 8711.56, 8710.33, 8712.0, 8717.57, 8719.14, 8718.5, 8722.28, 8727.97, 8730.92, 8734.22, 8738.78, 8745.29, 8751.8, 8758.84, 8761.74, 8775.61, 8786.91, 8795.42, 8802.97, 8808.31, 8828.52, 8843.73, 8856.06, 8873.31, 8894.58, 8915.93, 8929.7, 8939.65, 8942.97, 8942.49, 8939.35, 8929.22, 8917.26, 8911.07, 8903.33, 8896.93, 8893.2, 8896.83, 8902.4, 8913.98, 8916.8, 8923.86, 8929.48, 8929.82, 8926.38, 8923.86], "sma250": [8781.49, 8782.4, 8783.1, 8783.64, 8784.17, 8785.4, 8786.36, 8787.26, 8788.12, 8788.65, 8789.62, 8790.3, 8790.51, 8791.2, 8791.85, 8792.09, 8792.42, 8792.92, 8793.42, 8793.96, 8794.03, 8794.63, 8795.77, 8797.27, 8798.06, 8798.6, 8799.35, 8800.7, 8802.23, 8803.8, 8805.54, 8806.98, 8808.23, 8809.23, 8810.4, 8811.18, 8811.4, 8811.81, 8812.14, 8812.73, 8813.12, 8813.62, 8814.38, 8815.18, 8815.73, 8817.15, 8818.14, 8818.93, 8819.44, 8820.31, 8821.01, 8821.83, 8822.06, 8822.29, 8822.06, 8821.75, 8821.77, 8821.36, 8820.91, 8820.45, 8820.32, 8820.15, 8820.03, 8819.64, 8819.06, 8818.33, 8817.27, 8816.16, 8815.39, 8814.02, 8812.96, 8811.82, 8810.93, 8810.31, 8809.36, 8808.26, 8807.12, 8806.28, 8805.06, 8803.56, 8802.67, 8801.92, 8801.11, 8800.21, 8799.33, 8798.81, 8798.51, 8798.38, 8798.19, 8798.5, 8798.93, 8799.03, 8799.5, 8799.51, 8800.49, 8801.38, 8802.49, 8804.46, 8806.53, 8809.24, 8811.78, 8813.75, 8815.61, 8816.8, 8817.57, 8817.52, 8817.32, 8817.77, 8818.28, 8819.02, 8819.97, 8821.21, 8822.67, 8824.44, 8826.58, 8828.91, 8831.11, 8832.86, 8834.66, 8836.65], "rsi": [59.95, 64.86, 58.55, 55.83, 43.37, 44.29, 43.0, 36.41, 38.77, 43.4, 49.05, 52.13, 50.01, 60.1, 58.65, 46.87, 51.63, 60.55, 63.61, 48.95, 40.57, 61.1, 68.45, 77.12, 65.07, 65.49, 68.0, 72.42, 75.43, 81.21, 80.93, 77.72, 77.38, 72.98, 77.37, 65.54, 58.96, 52.56, 57.72, 59.25, 53.53, 45.54, 43.1, 34.06, 28.85, 37.38, 34.25, 36.34, 32.19, 41.48, 43.65, 44.45, 39.03, 35.27, 31.65, 23.64, 17.28, 16.24, 21.93, 19.53, 20.04, 20.47, 28.13, 22.91, 20.74, 18.63, 24.67, 29.63, 46.89, 39.08, 44.7, 51.23, 53.31, 49.58, 44.42, 48.88, 51.75, 51.29, 51.82, 54.01, 58.41, 58.92, 51.94, 69.63, 60.62, 60.45, 57.63, 61.81, 70.52, 69.77, 65.9, 58.18, 69.01, 62.42, 71.33, 64.33, 68.0, 72.02, 77.19, 76.38, 69.01, 63.64, 52.06, 46.06, 40.79, 37.44, 34.83, 45.28, 30.37, 36.84, 40.55, 40.32, 42.81, 46.46, 51.74, 55.17, 63.05, 66.76, 69.74, 82.68], "asx_norm": [100.0, 100.68, 100.17, 99.53, 99.55, 100.92, 100.76, 100.45, 100.24, 99.98, 100.48, 100.51, 100.51, 100.88, 100.87, 100.37, 100.31, 100.33, 100.67, 100.85, 100.09, 101.48, 102.09, 103.13, 102.32, 102.43, 102.91, 104.35, 105.29, 105.79, 105.7, 105.34, 105.55, 105.08, 104.84, 104.0, 103.53, 103.49, 103.3, 103.65, 103.36, 103.87, 104.57, 104.15, 103.13, 103.74, 103.56, 103.45, 102.44, 102.92, 102.76, 102.81, 101.79, 101.68, 100.63, 99.74, 99.84, 98.95, 99.23, 99.64, 99.62, 99.63, 99.93, 100.01, 99.29, 98.87, 99.04, 99.37, 100.29, 98.29, 99.06, 99.11, 99.67, 99.58, 98.82, 99.46, 100.22, 100.22, 99.59, 99.49, 100.48, 100.93, 100.6, 100.77, 100.33, 100.35, 100.52, 100.98, 100.95, 101.46, 101.64, 101.05, 101.4, 100.8, 103.43, 102.93, 103.03, 104.16, 104.44, 104.37, 103.63, 103.2, 101.36, 100.66, 99.61, 98.04, 97.79, 99.57, 99.18, 100.0, 100.79, 101.88, 102.67, 103.44, 104.08, 104.54, 104.31, 104.24, 103.65, 103.79], "gear_norm": [100.0, 101.51, 100.74, 99.23, 99.09, 102.11, 101.48, 100.8, 100.28, 99.8, 100.74, 100.88, 100.83, 101.51, 101.59, 100.51, 100.43, 100.23, 100.94, 101.59, 99.69, 102.82, 104.24, 106.24, 104.53, 104.84, 105.69, 108.94, 110.73, 111.82, 111.7, 110.96, 111.42, 110.17, 109.94, 107.94, 106.98, 106.86, 106.78, 107.46, 106.89, 108.0, 109.65, 109.05, 106.58, 108.06, 107.46, 107.52, 105.41, 107.32, 106.98, 107.12, 104.81, 104.95, 102.39, 100.63, 100.71, 98.86, 99.4, 100.17, 100.26, 100.14, 100.91, 101.08, 99.46, 98.52, 98.89, 99.57, 101.57, 97.21, 98.86, 98.92, 100.11, 99.86, 98.23, 99.74, 101.17, 101.31, 99.54, 99.66, 101.79, 102.31, 101.62, 102.11, 101.11, 101.2, 101.77, 102.39, 102.25, 103.47, 103.76, 102.62, 103.16, 101.85, 107.74, 106.61, 106.86, 109.82, 110.14, 110.25, 108.54, 107.69, 103.76, 102.11, 99.91, 96.64, 95.81, 99.54, 98.75, 100.54, 102.39, 104.53, 106.21, 107.89, 109.17, 110.14, 109.71, 109.51, 108.31, 108.46], "bboz_norm": [100.0, 98.33, 99.26, 100.83, 100.7, 97.82, 98.42, 99.07, 99.72, 100.42, 99.21, 99.17, 99.26, 98.61, 98.75, 99.91, 99.86, 100.19, 99.49, 99.07, 100.88, 97.77, 96.43, 94.16, 96.2, 95.87, 94.9, 91.88, 89.98, 89.01, 88.96, 89.75, 89.42, 90.54, 91.0, 93.04, 93.88, 93.97, 94.2, 93.46, 94.11, 93.09, 91.37, 92.25, 94.71, 93.18, 93.46, 93.69, 95.83, 94.02, 94.25, 94.34, 96.57, 96.57, 99.07, 100.93, 100.56, 102.5, 101.9, 101.35, 101.25, 101.25, 100.6, 100.37, 102.13, 103.01, 102.69, 101.99, 100.0, 104.55, 102.88, 102.78, 101.48, 101.86, 103.53, 102.18, 100.65, 100.51, 102.32, 102.04, 99.95, 99.44, 100.14, 99.81, 100.65, 100.65, 100.28, 99.49, 99.63, 98.56, 98.1, 99.54, 98.79, 100.09, 94.16, 95.41, 95.18, 92.39, 91.74, 91.84, 93.6, 94.39, 98.42, 99.91, 102.32, 105.66, 106.63, 101.95, 102.97, 101.02, 99.07, 96.66, 94.57, 92.67, 91.28, 90.4, 90.86, 90.91, 92.16, 92.02]};
-var BT = {"total_return": 18.2, "cagr": 8.6, "max_dd": -5.9, "win_rate": 69.0, "sharpe": 1.17, "labels": ["Dec '25", "Dec '25", "Dec '25", "Dec '25", "Jan '26", "Jan '26", "Jan '26", "Jan '26", "Feb '26", "Feb '26", "Feb '26", "Feb '26", "Mar '26", "Mar '26", "Mar '26", "Mar '26", "Apr '26", "Apr '26", "Apr '26", "Apr '26", "May '26", "May '26", "May '26", "May '26", "Jun '26", "Jun '26", "Jun '26", "Jun '26", "Jun '26", "Jul '26", "Jul '26", "Jul '26", "Jul '26", "Aug '26", "Aug '26", "Aug '26", "Aug '26", "Sep '26", "Sep '26", "Sep '26", "Sep '26", "Sep '26", "Oct '26", "Oct '26", "Oct '26", "Oct '26", "Nov '26", "Nov '26", "Nov '26", "Nov '26", "Dec '26", "Dec '26"], "equity": [100119, 101185, 99954, 100989, 100171, 101916, 100412, 102904, 101395, 103802, 104084, 104754, 102063, 103277, 103987, 104273, 104995, 107688, 107629, 106126, 106247, 108188, 110137, 108746, 108190, 109107, 109803, 109877, 110247, 110464, 110602, 110574, 112580, 115810, 117008, 113083, 113876, 112506, 110746, 112096, 111238, 111234, 112176, 111551, 111835, 111939, 112430, 116889, 114901, 116534, 117988, 119068], "bh_equity": [102879, 103626, 102721, 103862, 103605, 105095, 104646, 106828, 105912, 107751, 108259, 109321, 106521, 102812, 101249, 101581, 102222, 106351, 106676, 104449, 103623, 103679, 101338, 103562, 104008, 102516, 106252, 104694, 104595, 104896, 104951, 104769, 106610, 108969, 110218, 108066, 109193, 108027, 106289, 103330, 104346, 103769, 104083, 104657, 105051, 105446, 105883, 108769, 105841, 103972, 107211, 108850], "drawdowns": [0.0, 0.0, -1.22, -1.63, -2.42, -0.72, -2.5, -0.08, -1.54, 0.0, 0.0, 0.0, -2.8, -1.65, -0.97, -1.31, -0.63, -0.86, -0.92, -2.3, -2.19, -0.4, 0.0, -1.3, -1.81, -0.98, -0.35, -0.55, -0.21, -0.06, 0.0, -0.02, 0.0, 0.0, -0.56, -3.9, -3.23, -4.39, -5.89, -4.74, -5.47, -5.47, -4.67, -5.2, -4.96, -4.87, -4.46, -0.67, -2.36, -0.97, 0.0, -0.55], "regime_rows": [{"regime": "UPTREND", "days": 56, "sys_ret": 19.0, "asx_ret": 5.6}, {"regime": "STRONG UPTREND", "days": 75, "sys_ret": 16.8, "asx_ret": 4.6}, {"regime": "DOWNTREND", "days": 77, "sys_ret": 12.9, "asx_ret": 1.9}, {"regime": "NEUTRAL", "days": 41, "sys_ret": 12.9, "asx_ret": 1.6}, {"regime": "STRONG DOWNTREND", "days": 9, "sys_ret": 12.2, "asx_ret": 1.7}], "regime_transitions": [{"date": "29 Oct 2026", "from": "NEUTRAL", "to": "UPTREND", "price": 8892}, {"date": "02 Nov 2026", "from": "UPTREND", "to": "NEUTRAL", "price": 8856}, {"date": "05 Nov 2026", "from": "NEUTRAL", "to": "STRONG UPTREND", "price": 9065}, {"date": "17 Nov 2026", "from": "STRONG UPTREND", "to": "NEUTRAL", "price": 8883}, {"date": "19 Nov 2026", "from": "NEUTRAL", "to": "DOWNTREND", "price": 8730}, {"date": "20 Nov 2026", "from": "DOWNTREND", "to": "STRONG DOWNTREND", "price": 8593}, {"date": "24 Nov 2026", "from": "STRONG DOWNTREND", "to": "DOWNTREND", "price": 8726}, {"date": "27 Nov 2026", "from": "DOWNTREND", "to": "NEUTRAL", "price": 8834}, {"date": "30 Nov 2026", "from": "NEUTRAL", "to": "UPTREND", "price": 8929}, {"date": "04 Dec 2026", "from": "UPTREND", "to": "STRONG UPTREND", "price": 9162}]};
+var CD = {"labels": ["29 Jun", "30 Jun", "01 Jul", "02 Jul", "03 Jul", "06 Jul", "07 Jul", "08 Jul", "09 Jul", "10 Jul", "13 Jul", "14 Jul", "15 Jul", "16 Jul", "17 Jul", "20 Jul", "21 Jul", "22 Jul", "23 Jul", "24 Jul", "27 Jul", "28 Jul", "29 Jul", "30 Jul", "31 Jul", "03 Aug", "04 Aug", "05 Aug", "06 Aug", "07 Aug", "10 Aug", "11 Aug", "12 Aug", "13 Aug", "14 Aug", "17 Aug", "18 Aug", "19 Aug", "20 Aug", "21 Aug", "24 Aug", "25 Aug", "26 Aug", "27 Aug", "28 Aug", "31 Aug", "01 Sep", "02 Sep", "03 Sep", "04 Sep", "07 Sep", "08 Sep", "09 Sep", "10 Sep", "11 Sep", "14 Sep", "15 Sep", "16 Sep", "17 Sep", "18 Sep", "21 Sep", "22 Sep", "23 Sep", "24 Sep", "25 Sep", "28 Sep", "29 Sep", "30 Sep", "01 Oct", "02 Oct", "05 Oct", "06 Oct", "07 Oct", "08 Oct", "09 Oct", "12 Oct", "13 Oct", "14 Oct", "15 Oct", "16 Oct", "19 Oct", "20 Oct", "21 Oct", "22 Oct", "23 Oct", "26 Oct", "27 Oct", "28 Oct", "29 Oct", "30 Oct", "02 Nov", "03 Nov", "04 Nov", "05 Nov", "06 Nov", "09 Nov", "10 Nov", "11 Nov", "12 Nov", "13 Nov", "16 Nov", "17 Nov", "18 Nov", "19 Nov", "20 Nov", "23 Nov", "24 Nov", "25 Nov", "26 Nov", "27 Nov", "30 Nov", "01 Dec", "02 Dec", "03 Dec", "04 Dec", "07 Dec", "08 Dec", "09 Dec", "10 Dec", "11 Dec"], "closes": [8823.4, 8778.7, 8722.9, 8724.5, 8844.4, 8831.0, 8803.9, 8785.1, 8762.5, 8806.0, 8808.5, 8808.5, 8841.1, 8840.7, 8796.7, 8791.3, 8793.3, 8823.0, 8839.0, 8772.3, 8894.0, 8947.8, 9038.6, 8967.7, 8976.8, 9019.3, 9145.8, 9227.8, 9271.6, 9263.6, 9232.6, 9250.6, 9209.4, 9188.5, 9115.2, 9073.2, 9070.0, 9053.8, 9083.8, 9058.9, 9103.1, 9164.6, 9127.8, 9038.2, 9092.3, 9076.0, 9066.7, 8978.4, 9020.1, 9005.9, 9010.9, 8920.8, 8911.4, 8819.4, 8741.2, 8749.9, 8672.5, 8696.5, 8732.4, 8731.2, 8731.9, 8757.8, 8765.3, 8702.0, 8665.0, 8679.7, 8709.3, 8789.3, 8614.4, 8682.1, 8686.4, 8735.7, 8727.7, 8660.9, 8716.6, 8783.2, 8783.9, 8727.9, 8719.7, 8806.7, 8845.7, 8816.9, 8831.3, 8793.2, 8795.2, 8809.9, 8850.1, 8847.3, 8891.8, 8908.1, 8856.5, 8886.8, 8834.5, 9065.1, 9020.8, 9029.7, 9129.0, 9153.2, 9146.8, 9082.2, 9044.7, 8883.2, 8821.8, 8730.4, 8592.6, 8570.6, 8726.4, 8692.4, 8763.8, 8833.6, 8929.0, 8998.2, 9066.1, 9121.6, 9161.9, 9142.1, 9135.8, 9084.4, 9096.5, 8874.8], "sma20": [8776.55, 8779.02, 8778.94, 8775.88, 8783.8, 8794.09, 8804.08, 8810.67, 8817.13, 8817.23, 8811.96, 8806.5, 8800.24, 8796.72, 8795.12, 8793.88, 8794.19, 8794.92, 8799.44, 8799.84, 8803.37, 8811.83, 8827.61, 8839.77, 8846.39, 8855.8, 8872.9, 8895.03, 8920.49, 8943.37, 8964.57, 8986.68, 9005.09, 9022.48, 9038.41, 9052.5, 9066.34, 9077.88, 9090.12, 9104.45, 9114.9, 9125.74, 9130.2, 9133.73, 9139.5, 9142.34, 9138.38, 9125.91, 9113.34, 9100.45, 9089.37, 9072.88, 9057.98, 9039.53, 9020.83, 9004.66, 8984.79, 8966.92, 8949.35, 8932.97, 8914.41, 8894.07, 8875.94, 8859.13, 8837.77, 8817.95, 8800.08, 8790.63, 8770.34, 8754.15, 8737.93, 8728.67, 8719.49, 8711.56, 8710.33, 8712.0, 8717.57, 8719.14, 8718.5, 8722.28, 8727.97, 8730.92, 8734.22, 8738.78, 8745.29, 8751.8, 8758.84, 8761.74, 8775.61, 8786.91, 8795.42, 8802.97, 8808.31, 8828.52, 8843.73, 8856.06, 8873.31, 8894.58, 8915.93, 8929.7, 8939.65, 8942.97, 8942.49, 8939.35, 8929.22, 8917.26, 8911.07, 8903.33, 8896.93, 8893.2, 8896.83, 8902.4, 8913.98, 8916.8, 8923.86, 8929.48, 8929.82, 8926.38, 8923.86, 8913.49], "sma250": [8782.4, 8783.1, 8783.64, 8784.17, 8785.4, 8786.36, 8787.26, 8788.12, 8788.65, 8789.62, 8790.3, 8790.51, 8791.2, 8791.85, 8792.09, 8792.42, 8792.92, 8793.42, 8793.96, 8794.03, 8794.63, 8795.77, 8797.27, 8798.06, 8798.6, 8799.35, 8800.7, 8802.23, 8803.8, 8805.54, 8806.98, 8808.23, 8809.23, 8810.4, 8811.18, 8811.4, 8811.81, 8812.14, 8812.73, 8813.12, 8813.62, 8814.38, 8815.18, 8815.73, 8817.15, 8818.14, 8818.93, 8819.44, 8820.31, 8821.01, 8821.83, 8822.06, 8822.29, 8822.06, 8821.75, 8821.77, 8821.36, 8820.91, 8820.45, 8820.32, 8820.15, 8820.03, 8819.64, 8819.06, 8818.33, 8817.27, 8816.16, 8815.39, 8814.02, 8812.96, 8811.82, 8810.93, 8810.31, 8809.36, 8808.26, 8807.12, 8806.28, 8805.06, 8803.56, 8802.67, 8801.92, 8801.11, 8800.21, 8799.33, 8798.81, 8798.51, 8798.38, 8798.19, 8798.5, 8798.93, 8799.03, 8799.5, 8799.51, 8800.49, 8801.38, 8802.49, 8804.46, 8806.53, 8809.24, 8811.78, 8813.75, 8815.61, 8816.8, 8817.57, 8817.52, 8817.32, 8817.77, 8818.28, 8819.02, 8819.97, 8821.21, 8822.67, 8824.44, 8826.58, 8828.91, 8831.11, 8832.86, 8834.66, 8836.65, 8837.81], "rsi": [64.86, 58.55, 55.83, 43.37, 44.29, 43.0, 36.41, 38.77, 43.4, 49.05, 52.13, 50.01, 60.1, 58.65, 46.87, 51.63, 60.55, 63.61, 48.95, 40.57, 61.1, 68.45, 77.12, 65.07, 65.49, 68.0, 72.42, 75.43, 81.21, 80.93, 77.72, 77.38, 72.98, 77.37, 65.54, 58.96, 52.56, 57.72, 59.25, 53.53, 45.54, 43.1, 34.06, 28.85, 37.38, 34.25, 36.34, 32.19, 41.48, 43.65, 44.45, 39.03, 35.27, 31.65, 23.64, 17.28, 16.24, 21.93, 19.53, 20.04, 20.47, 28.13, 22.91, 20.74, 18.63, 24.67, 29.63, 46.89, 39.08, 44.7, 51.23, 53.31, 49.58, 44.42, 48.88, 51.75, 51.29, 51.82, 54.01, 58.41, 58.92, 51.94, 69.63, 60.62, 60.45, 57.63, 61.81, 70.52, 69.77, 65.9, 58.18, 69.01, 62.42, 71.33, 64.33, 68.0, 72.02, 77.19, 76.38, 69.01, 63.64, 52.06, 46.06, 40.79, 37.44, 34.83, 45.28, 30.37, 36.84, 40.55, 40.32, 42.81, 46.46, 51.74, 55.17, 63.05, 66.76, 69.74, 82.68, 65.67], "asx_norm": [100.0, 99.49, 98.86, 98.88, 100.24, 100.09, 99.78, 99.57, 99.31, 99.8, 99.83, 99.83, 100.2, 100.2, 99.7, 99.64, 99.66, 100.0, 100.18, 99.42, 100.8, 101.41, 102.44, 101.64, 101.74, 102.22, 103.65, 104.58, 105.08, 104.99, 104.64, 104.84, 104.37, 104.14, 103.31, 102.83, 102.79, 102.61, 102.95, 102.67, 103.17, 103.87, 103.45, 102.43, 103.05, 102.86, 102.76, 101.76, 102.23, 102.07, 102.13, 101.1, 101.0, 99.95, 99.07, 99.17, 98.29, 98.56, 98.97, 98.96, 98.96, 99.26, 99.34, 98.62, 98.2, 98.37, 98.71, 99.61, 97.63, 98.4, 98.45, 99.01, 98.92, 98.16, 98.79, 99.54, 99.55, 98.92, 98.82, 99.81, 100.25, 99.93, 100.09, 99.66, 99.68, 99.85, 100.3, 100.27, 100.78, 100.96, 100.38, 100.72, 100.13, 102.74, 102.24, 102.34, 103.46, 103.74, 103.67, 102.93, 102.51, 100.68, 99.98, 98.95, 97.38, 97.13, 98.9, 98.52, 99.32, 100.12, 101.2, 101.98, 102.75, 103.38, 103.84, 103.61, 103.54, 102.96, 103.1, 100.58], "gear_norm": [100.0, 99.24, 97.76, 97.62, 100.59, 99.97, 99.3, 98.79, 98.32, 99.24, 99.38, 99.33, 100.0, 100.08, 99.02, 98.93, 98.74, 99.44, 100.08, 98.2, 101.29, 102.69, 104.66, 102.97, 103.28, 104.12, 107.32, 109.09, 110.15, 110.04, 109.31, 109.76, 108.53, 108.3, 106.34, 105.39, 105.27, 105.19, 105.86, 105.3, 106.4, 108.02, 107.43, 104.99, 106.45, 105.86, 105.92, 103.84, 105.72, 105.39, 105.53, 103.25, 103.39, 100.87, 99.13, 99.21, 97.39, 97.92, 98.68, 98.77, 98.65, 99.41, 99.58, 97.98, 97.05, 97.42, 98.09, 100.06, 95.76, 97.39, 97.45, 98.63, 98.37, 96.77, 98.26, 99.66, 99.8, 98.06, 98.18, 100.28, 100.79, 100.11, 100.59, 99.61, 99.69, 100.25, 100.87, 100.73, 101.94, 102.22, 101.09, 101.63, 100.34, 106.14, 105.02, 105.27, 108.19, 108.5, 108.61, 106.93, 106.09, 102.22, 100.59, 98.43, 95.2, 94.39, 98.06, 97.28, 99.05, 100.87, 102.97, 104.63, 106.28, 107.55, 108.5, 108.08, 107.88, 106.7, 106.84, 101.49], "bboz_norm": [100.0, 100.94, 102.55, 102.41, 99.48, 100.09, 100.75, 101.42, 102.12, 100.9, 100.85, 100.94, 100.28, 100.42, 101.6, 101.56, 101.89, 101.18, 100.75, 102.59, 99.43, 98.07, 95.75, 97.83, 97.5, 96.51, 93.44, 91.51, 90.52, 90.47, 91.27, 90.94, 92.08, 92.55, 94.62, 95.47, 95.57, 95.8, 95.05, 95.71, 94.67, 92.92, 93.82, 96.32, 94.76, 95.05, 95.28, 97.45, 95.61, 95.85, 95.94, 98.21, 98.21, 100.75, 102.64, 102.26, 104.25, 103.63, 103.07, 102.97, 102.97, 102.31, 102.08, 103.87, 104.76, 104.43, 103.73, 101.7, 106.32, 104.62, 104.53, 103.21, 103.58, 105.28, 103.92, 102.36, 102.22, 104.06, 103.77, 101.65, 101.13, 101.84, 101.51, 102.36, 102.36, 101.98, 101.18, 101.32, 100.24, 99.76, 101.23, 100.47, 101.79, 95.75, 97.03, 96.79, 93.96, 93.3, 93.4, 95.19, 95.99, 100.09, 101.6, 104.06, 107.45, 108.44, 103.68, 104.72, 102.74, 100.75, 98.3, 96.18, 94.25, 92.83, 91.93, 92.41, 92.45, 93.73, 93.58, 98.92]};
+var BT = {"total_return": 18.0, "cagr": 8.6, "max_dd": -6.0, "win_rate": 92.0, "sharpe": 1.14, "labels": ["Dec '25", "Dec '25", "Dec '25", "Dec '25", "Jan '26", "Jan '26", "Jan '26", "Jan '26", "Feb '26", "Feb '26", "Feb '26", "Feb '26", "Mar '26", "Mar '26", "Mar '26", "Mar '26", "Apr '26", "Apr '26", "Apr '26", "Apr '26", "May '26", "May '26", "May '26", "May '26", "Jun '26", "Jun '26", "Jun '26", "Jun '26", "Jul '26", "Jul '26", "Jul '26", "Jul '26", "Jul '26", "Aug '26", "Aug '26", "Aug '26", "Aug '26", "Sep '26", "Sep '26", "Sep '26", "Sep '26", "Sep '26", "Oct '26", "Oct '26", "Oct '26", "Oct '26", "Nov '26", "Nov '26", "Nov '26", "Nov '26", "Dec '26", "Dec '26"], "equity": [99812, 100272, 101179, 100706, 100405, 102320, 101384, 100889, 99574, 102163, 103796, 104881, 101071, 103168, 104743, 104149, 104871, 108165, 107344, 106278, 106164, 108193, 109302, 108771, 108033, 108606, 110351, 109747, 110405, 110390, 110471, 110443, 113828, 116917, 116087, 112501, 113205, 111435, 110460, 111746, 110997, 110530, 112033, 111712, 111703, 111807, 112297, 117048, 114765, 116558, 118495, 117950], "bh_equity": [103242, 103369, 104146, 104318, 104396, 106082, 105927, 106171, 104252, 106752, 108712, 110115, 105954, 103154, 100895, 101948, 104491, 107388, 107132, 104275, 103913, 103796, 103006, 103642, 104439, 103588, 107335, 105444, 104421, 105165, 105836, 105619, 108200, 110465, 110245, 108382, 109268, 107479, 106677, 104105, 104928, 105216, 104478, 104481, 105718, 105910, 105757, 109572, 105605, 104056, 108529, 108748], "drawdowns": [-0.19, -0.79, 0.0, -1.79, -2.08, -0.21, -1.44, -1.92, -3.2, -1.46, -0.16, 0.0, -3.63, -1.63, -0.13, -1.31, -0.63, -0.31, -1.06, -2.05, -2.15, -0.28, -0.64, -1.17, -1.84, -1.31, 0.0, -0.55, 0.0, -0.01, 0.0, -0.02, 0.0, 0.0, -1.23, -4.28, -3.68, -5.19, -6.02, -4.92, -5.56, -5.96, -4.68, -4.95, -4.96, -4.87, -4.46, -0.41, -2.36, -0.83, 0.0, -1.37], "regime_rows": [{"regime": "UPTREND", "days": 55, "sys_ret": 19.2, "asx_ret": 5.8}, {"regime": "STRONG UPTREND", "days": 75, "sys_ret": 16.8, "asx_ret": 4.6}, {"regime": "DOWNTREND", "days": 77, "sys_ret": 12.9, "asx_ret": 1.9}, {"regime": "NEUTRAL", "days": 42, "sys_ret": 14.9, "asx_ret": 2.1}, {"regime": "STRONG DOWNTREND", "days": 9, "sys_ret": 12.2, "asx_ret": 1.7}], "regime_transitions": [{"date": "02 Nov 2026", "from": "UPTREND", "to": "NEUTRAL", "price": 8856}, {"date": "05 Nov 2026", "from": "NEUTRAL", "to": "STRONG UPTREND", "price": 9065}, {"date": "17 Nov 2026", "from": "STRONG UPTREND", "to": "NEUTRAL", "price": 8883}, {"date": "19 Nov 2026", "from": "NEUTRAL", "to": "DOWNTREND", "price": 8730}, {"date": "20 Nov 2026", "from": "DOWNTREND", "to": "STRONG DOWNTREND", "price": 8593}, {"date": "24 Nov 2026", "from": "STRONG DOWNTREND", "to": "DOWNTREND", "price": 8726}, {"date": "27 Nov 2026", "from": "DOWNTREND", "to": "NEUTRAL", "price": 8834}, {"date": "30 Nov 2026", "from": "NEUTRAL", "to": "UPTREND", "price": 8929}, {"date": "04 Dec 2026", "from": "UPTREND", "to": "STRONG UPTREND", "price": 9162}, {"date": "11 Dec 2026", "from": "STRONG UPTREND", "to": "NEUTRAL", "price": 8875}]};
 
 var baseOpts = {
   responsive: true, maintainAspectRatio: false,
